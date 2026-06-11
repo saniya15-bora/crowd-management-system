@@ -1,0 +1,19 @@
+# ============================================================
+#  Crowd Management System — Python Dependencies
+#  Install with:  pip install -r requirements.txt
+# ============================================================
+
+# --- Backend ---
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+sqlalchemy==2.0.30
+pydantic==2.7.1
+
+# --- Computer Vision Pipeline ---
+ultralytics==8.2.24
+opencv-python==4.9.0.80
+requests==2.32.3
+
+# --- Dashboard ---
+streamlit==1.35.0
+pandas==2.2.2
